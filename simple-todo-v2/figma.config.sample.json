@@ -1,0 +1,7 @@
+{
+  "token": "YOUR_FIGMA_TOKEN",
+  "fileKey": "YOUR_FILE_KEY",
+  "nodeIds": ["1:2", "18:475", "18:886"],
+  "exportSvgs": true
+}
+
