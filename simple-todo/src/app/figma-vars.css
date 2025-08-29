@@ -1,0 +1,13 @@
+:root{
+  --container-width: 750px;
+  --search-width: 595px;
+  --textfield-height: 38px;
+  --dropdown-minw: 85px;
+  --dropdown-height: 38px;
+  --theme-button-size: 38px;
+  --list-width: 520px;
+  --checkbox-size: 26px;
+  --title-size: 26px;
+  --title-leading: 39px;
+  --item-font-size: 20px;
+}

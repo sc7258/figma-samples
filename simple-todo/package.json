@@ -1,0 +1,35 @@
+{
+  "name": "simple-todo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "figma": "npm run figma:fetch && npm run figma:apply",
+    "figma:fetch": "node scripts/fetch-figma.mjs",
+    "figma:file": "node scripts/fetch-figma.mjs --file",
+    "figma:styles": "node scripts/fetch-figma.mjs --styles",
+    "figma:variables": "node scripts/fetch-figma.mjs --variables",
+    "figma:nodes": "node scripts/fetch-figma.mjs --nodes",
+    "figma:images": "node scripts/fetch-figma.mjs --images",
+    "figma:apply": "node scripts/apply-figma-tokens.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "next": "15.5.2"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.2",
+    "@eslint/eslintrc": "^3"
+  }
+}

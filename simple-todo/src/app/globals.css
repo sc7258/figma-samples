@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./figma-vars.css";
+
+body {
+  background-color: #F7F7F7;
+}
+
+/* Tailwind v4 custom theme tokens */
+@theme {
+  --color-primary: #6C63FF;
+  --color-primary-dark: #534CC2;
+  --color-light-gray: #F7F7F7;
+  --color-dark-gray: #252525;
+  --color-danger: #E50000;
+  --color-icon-gray: #CDCDCD;
+  --color-light-purple: #C3C1E6;
+}
+
+/* Utility to use Inter where needed (inputs, etc.) */
+.font-inter {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, Segoe UI,
+    Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
